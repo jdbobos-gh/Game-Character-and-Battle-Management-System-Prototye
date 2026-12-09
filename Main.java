@@ -63,6 +63,7 @@ public class Main {
     String name = input.nextLine();
     System.out.print("Jersey number: ");
     int number = input.nextInt();
+    input.nextLine();
     for(Player existingPlayer : selectedTeam.getPlayers()) {
       if(existingPlayer.getName().equalsIgnoreCase(name) && existingPlayer.getJerseyNumber() == number) {
         System.out.println("Error: This player and jersey number already exist on " + selectedTeam.getTeamName() + ".");
