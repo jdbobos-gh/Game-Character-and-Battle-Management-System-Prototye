@@ -4,5 +4,5 @@ public abstract class GameEvent {
     this.player = player;
   }
   public abstract void apply(Match match);
-  public abstract String getDescription;
+  public abstract String getDescription();
 }
