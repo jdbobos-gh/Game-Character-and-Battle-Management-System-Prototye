@@ -64,7 +64,7 @@ public class Main {
     System.out.print("Jersey number: ");
     int number = input.nextInt();
     for(Player existingPlayer : selectedTeam.getPlayers()) {
-      if(existingPlayer.getName().equalsIgnoreCase(name) && existingPlayer.getJersey Number == number) {
+      if(existingPlayer.getName().equalsIgnoreCase(name) && existingPlayer.getJerseyNumber() == number) {
         System.out.println("Error: This player and jersey number already exist on " + selectedTeam.getTeamName() + ".");
         return;
       }
@@ -182,7 +182,7 @@ public class Main {
     int eventChoice = input.nextInt();
     input.nextLine();
     GameEvent event = null;
-    switch(choice) {
+    switch(eventChoice) {
       case 1:
         event = new TwoPointShot(selectedPlayer);
         break;
