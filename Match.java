@@ -70,7 +70,7 @@ public class Match {
       return;
     }
     for(int i = 0; i < eventHistory.size(); i++) {
-      System.out.println((i + 1) + ". " + eventHistory.get(i).getDDescription());
+      System.out.println((i + 1) + ". " + eventHistory.get(i).getDescription());
     }
   }
 }
